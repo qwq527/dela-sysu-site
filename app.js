@@ -1,4 +1,4 @@
-﻿const tabs = Array.from(document.querySelectorAll('[data-tab]'));
+const tabs = Array.from(document.querySelectorAll('[data-tab]'));
 const panels = Array.from(document.querySelectorAll('[data-panel]'));
 const previewArea = document.querySelector('#screenshots');
 
@@ -62,6 +62,7 @@ copyButton?.addEventListener('click', async () => {
     copyButton.textContent = '复制失败';
   }
 });
+
 document.querySelectorAll('[data-copy]').forEach((button) => {
   button.addEventListener('click', async () => {
     const target = document.querySelector(button.dataset.copy);
