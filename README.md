@@ -1,7 +1,8 @@
-﻿# Dela 中大版官网
+# Dela 中大版官网
 
-静态站点，无构建步骤。把本目录内容放到任意静态托管即可。
+正式地址：https://delasysu.netlify.app
 
+静态站点，无构建步骤；GitHub Pages 那份作为备份。
 ## 本地预览
 
 ```powershell
@@ -65,4 +66,5 @@ https://github.com/<用户名>/<仓库>/releases/download/v1.0.0/Dela-SYSU-v3-1.
 | `.nojekyll` | 关闭 GitHub Pages 的 Jekyll 处理 |
 | `check.mjs` | 本地截图脚本，可不部署 |
 | `shot-*.png` | 本地预览截图，可不部署 |
+
 
