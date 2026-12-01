@@ -1,4 +1,4 @@
-# Dela 中大版官网
+﻿# Dela 中大版官网
 
 静态站点，无构建步骤。把本目录内容放到任意静态托管即可。
 
@@ -41,7 +41,7 @@ https://<你的用户名>.github.io/dela-sysu-site/
 `index.html` 里的安装包链接是相对路径：
 
 ```
-./downloads/Dela-SYSU-v3-3.1.0-sysu.3-win-x64.exe
+./downloads/Dela-SYSU-v3-1.0.0-win-x64.exe
 ./downloads/Dela-SYSU-v3-source.zip
 ```
 
@@ -51,7 +51,7 @@ https://<你的用户名>.github.io/dela-sysu-site/
 - 或把链接改成 GitHub Releases 地址，例如：
 
 ```
-https://github.com/<用户名>/<仓库>/releases/download/v3.1.0-sysu.3/Dela-SYSU-v3-3.1.0-sysu.3-win-x64.exe
+https://github.com/<用户名>/<仓库>/releases/download/v1.0.0/Dela-SYSU-v3-1.0.0-win-x64.exe
 ```
 
 ## 文件说明
@@ -65,3 +65,4 @@ https://github.com/<用户名>/<仓库>/releases/download/v3.1.0-sysu.3/Dela-SYS
 | `.nojekyll` | 关闭 GitHub Pages 的 Jekyll 处理 |
 | `check.mjs` | 本地截图脚本，可不部署 |
 | `shot-*.png` | 本地预览截图，可不部署 |
+
