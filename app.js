@@ -1,4 +1,4 @@
-const tabs = Array.from(document.querySelectorAll('[data-tab]'));
+﻿const tabs = Array.from(document.querySelectorAll('[data-tab]'));
 const panels = Array.from(document.querySelectorAll('[data-panel]'));
 const previewArea = document.querySelector('#screenshots');
 
@@ -61,4 +61,18 @@ copyButton?.addEventListener('click', async () => {
   } catch {
     copyButton.textContent = '复制失败';
   }
+});
+document.querySelectorAll('[data-copy]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const target = document.querySelector(button.dataset.copy);
+    const value = target?.textContent?.trim() ?? '';
+    if (!value) return;
+    try {
+      await navigator.clipboard.writeText(value);
+      button.textContent = '已复制';
+      setTimeout(() => { button.textContent = '复制'; }, 1500);
+    } catch {
+      button.textContent = '复制失败';
+    }
+  });
 });
