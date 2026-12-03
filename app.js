@@ -32,3 +32,20 @@ document.querySelectorAll('[data-copy]').forEach((button) => {
     }
   });
 });
+
+const menuButton = document.querySelector('[data-menu]');
+if (menuButton) {
+  const menu = document.querySelector(menuButton.dataset.menu);
+  menuButton.addEventListener('click', (event) => {
+    event.stopPropagation();
+    const open = menu.hidden;
+    menu.hidden = !open;
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('click', (event) => {
+    if (!menu.hidden && !menu.contains(event.target)) {
+      menu.hidden = true;
+      menuButton.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
