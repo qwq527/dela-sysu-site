@@ -478,3 +478,61 @@ a {
 .gallery img { width: 100%; display: block; }
 .gallery figcaption { padding: 10px 12px; font-size: 12px; color: var(--ink-2); }
 .gallery b { color: var(--ink); }
+
+/* 绿色主题：中大绿作为强调色，其余保持中性阅读体验 */
+:root {
+  --accent: #0b6b3a;
+  --accent-dark: #084f2b;
+  --accent-soft: #eaf5ee;
+}
+
+.nav .pill,
+.btn.dark {
+  background: var(--accent);
+}
+
+.nav .pill:hover,
+.btn.dark:hover {
+  background: var(--accent-dark);
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.hero h1 span {
+  color: var(--accent);
+}
+
+.btn svg {
+  margin-right: 8px;
+  flex: none;
+}
+
+.btn.ghost:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.section-head h2::after {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 3px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.section.soft {
+  background: var(--accent-soft);
+}
+
+a {
+  color: var(--accent);
+}
+
+.nav a:hover {
+  color: var(--accent);
+}
