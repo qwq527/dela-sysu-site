@@ -5,12 +5,12 @@
     <link rel="icon" href="./assets/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="./assets/icon-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="./assets/icon-180.png" />
+    <link rel="canonical" href="https://delasysu.netlify.app/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Dela 中大版 · AI 桌面学习工作台</title>
-    <link rel="canonical" href="https://delasysu.netlify.app/" />
     <meta
       name="description"
-      content="面向中山大学学习场景的 AI 桌面工作台：课程资料、待办、课表、邮箱、便签与 AI 助手放在一起。"
+      content="面向中山大学学习场景的 AI 桌面工作台：课程资料、待办、课表、邮箱、文献阅读与 AI 助手放在一起，手机可以扫码连回电脑。"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -24,11 +24,10 @@
       </a>
       <nav>
         <a href="#product">产品</a>
+        <a href="#features">功能</a>
         <a href="#screens">界面</a>
         <a href="#download">下载</a>
-                <a href="#install">安装</a>
-        <a href="#network">网络</a>
-        <a href="#key">API Key</a>
+        <a href="#guide">上手</a>
         <a href="#faq">常见问题</a>
       </nav>
       <div class="nav-actions">
@@ -44,98 +43,200 @@
           <h1>Dela<br /><span>中大版</span></h1>
           <p class="tagline">An agent harness designed for SYSUer</p>
           <p class="desc">
-            面向中大学习场景的 AI 桌面工作台：导入教务课表、整理课程资料、阅读批注、向 AI
-            提问，把校园里散落的事情放进一个窗口。
+            导入教务课表，整理课程资料，在桌面上阅读、批注、提问；出门在外时，用手机扫码连回电脑继续用。
           </p>
           <div class="actions">
-            <a class="btn dark" href="https://github.com/qwq527/dela-sysu-desktop/releases/download/v1.0.0/Dela-SYSU-v3-1.0.0-win-x64.exe"><svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M3 5.6 10.4 4.1v6.9H3zM11.6 3.9 21 2.3v8.7h-9.4zM3 12h7.4v6.9L3 17.4zM11.6 12H21v8.7l-9.4-1.6z"/></svg>Windows 版</a>
-            <a class="btn ghost" href="https://github.com/qwq527/dela-sysu-mobile/releases/download/v1.0.0/dela-sysu-mobile-1.0.0.apk"><svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M7 9h10v8a2 2 0 0 1-2 2h-1v3h-2v-3h-1v3H9v-3H8a2 2 0 0 1-2-2V9Zm-2 .5a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-3 0v-4A1.5 1.5 0 0 1 5 9.5Zm14 0a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-3 0v-4A1.5 1.5 0 0 1 19 9.5ZM8.2 4.1 7.4 2.8l1.1-.6.9 1.4a6.5 6.5 0 0 1 5.2 0l.9-1.4 1.1.6-.8 1.3A5.4 5.4 0 0 1 17 7H7a5.4 5.4 0 0 1 1.2-2.9ZM9.5 5.6a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2Zm5 0a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2Z"/></svg>Android 版</a>
-            <a class="btn ghost" href="https://github.com/qwq527" rel="noreferrer"><svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.2 3 .9.1-.7.4-1.2.7-1.5-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>GitHub</a>
+            <a class="btn dark" href="https://github.com/qwq527/dela-sysu-desktop/releases/download/v1.0.0/Dela-SYSU-v3-1.0.0-win-x64.exe">
+              <svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M3 5.6 10.4 4.1v6.9H3zM11.6 3.9 21 2.3v8.7h-9.4zM3 12h7.4v6.9L3 17.4zM11.6 12H21v8.7l-9.4-1.6z"/></svg>
+              Windows 版
+            </a>
+            <a class="btn ghost" href="https://github.com/qwq527/dela-sysu-mobile/releases/download/v1.0.0/dela-sysu-mobile-1.0.0.apk">
+              <svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M7 9h10v8a2 2 0 0 1-2 2h-1v3h-2v-3h-1v3H9v-3H8a2 2 0 0 1-2-2V9Zm-2 .5a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-3 0v-4A1.5 1.5 0 0 1 5 9.5Zm14 0a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-3 0v-4A1.5 1.5 0 0 1 19 9.5ZM8.2 4.1 7.4 2.8l1.1-.6.9 1.4a6.5 6.5 0 0 1 5.2 0l.9-1.4 1.1.6-.8 1.3A5.4 5.4 0 0 1 17 7H7a5.4 5.4 0 0 1 1.2-2.9ZM9.5 5.6a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2Zm5 0a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2Z"/></svg>
+              Android 版
+            </a>
+            <a class="btn ghost" href="https://github.com/qwq527" rel="noreferrer">
+              <svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.2 3 .9.1-.7.4-1.2.7-1.5-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+              GitHub
+            </a>
           </div>
           <p class="meta">Windows x64 · 免费开源 · AI 服务自行配置</p>
         </div>
         <div class="hero-art">
-          <img alt="Dela 中大版角色" src="./assets/hero.png" />
+          <img alt="Dela 中大版角色立绘" src="./assets/hero.png" />
         </div>
+      </section>
+
+      <section class="origin">
+        <p>
+          独立衍生项目：基于 <a href="https://github.com/Chang-Yo/Dela" rel="noreferrer">Chang-Yo 的 Dela</a>
+          开源项目适配中大场景，保留上游署名与 GPL-3.0 许可。与中山大学无官方隶属关系。
+        </p>
       </section>
 
       <section class="section" id="product">
         <div class="section-head">
           <h2>为一个更顺手的学习桌面而生</h2>
-          <p>本地优先，数据留在自己的电脑上；AI 只在你配置模型后参与。</p>
+          <p>本地优先：资料留在自己电脑；AI 只在你配置模型后参与。</p>
         </div>
-        <div class="features">
-          <article>
-            <span>01</span>
-            <h3>AI 对话与工具</h3>
-            <p>在项目里引用文件提问、读写资料、运行命令。工具轨迹可折叠，权限按模式控制。</p>
+        <div class="grid three">
+          <article class="card">
+            <h3>课程即项目</h3>
+            <p>一门课一个本地项目，课件、笔记、批注和对话放在同一处。</p>
           </article>
-          <article>
-            <span>02</span>
-            <h3>待办与课表</h3>
-            <p>导入教务课表，查看本周课量与下一堂课；作业、复习计划统一收进待办并提醒到期。</p>
+          <article class="card">
+            <h3>AI 在项目里干活</h3>
+            <p>读写文件、跑命令、整理资料，结果回到对话里，随时可查。</p>
           </article>
-          <article>
-            <span>03</span>
-            <h3>校园与邮箱</h3>
-            <p>校园办事入口汇总；邮箱与逸友区在同一处登录使用，教务通知可提取截止日期。</p>
-          </article>
-          <article>
-            <span>04</span>
-            <h3>技能与插件</h3>
-            <p>从目录或 GitHub 安装技能与插件，插件技能直接进入会话，MCP 服务统一合并。</p>
+          <article class="card">
+            <h3>手机连回电脑</h3>
+            <p>扫码配对后，手机发任务、电脑执行；离开宿舍也能继续。</p>
           </article>
         </div>
       </section>
 
-      <section class="section soft" id="screens">
+      <section class="section soft" id="features">
         <div class="section-head">
-          <h2>真实界面</h2>
-          <p>不摆拍，以下都是软件里截的；会自动轮播，鼠标移入暂停。</p>
+          <h2>功能一览</h2>
+          <p>桌面端覆盖学习主流程，手机端补齐随时可用。</p>
         </div>
-                <div class="tabs" role="tablist" aria-label="界面预览">
+        <div class="grid three">
+          <article class="card feature">
+            <h3>待办与课表</h3>
+            <p>从教务通知提取截止日期，和课程、项目放在一起。</p>
+          </article>
+          <article class="card feature">
+            <h3>校园邮箱</h3>
+            <p>配置中大邮箱后收发邮件，撰写时可直接拖文件当附件。</p>
+          </article>
+          <article class="card feature">
+            <h3>文献阅读</h3>
+            <p>PDF 原文、批注与 AI 提问同屏，批注可导出 Markdown。</p>
+          </article>
+          <article class="card feature">
+            <h3>便签与资料</h3>
+            <p>随手记录、按课程归档，资料树和对话共用一套项目。</p>
+          </article>
+          <article class="card feature">
+            <h3>状态与通知</h3>
+            <p>会话运行中转圈，完成变绿，等待输入变黄，异常变红。</p>
+          </article>
+          <article class="card feature">
+            <h3>技能与 MCP</h3>
+            <p>用技能扩展工作流，接入 MCP 服务，工具能力可插拔。</p>
+          </article>
+        </div>
+
+        <div class="highlight">
+          <div>
+            <h3>手机端：把电脑带到手边</h3>
+            <p>桌面打开 Dela，进入「手机连接」，手机扫码即可。手机负责发指令，电脑负责读写文件和执行命令。</p>
+            <ul>
+              <li>扫码配对，不用手抄 IP</li>
+              <li>手机可新建会话、选择工作文件夹</li>
+              <li>电脑关机或网关退出即断开，不会偷偷常驻</li>
+            </ul>
+          </div>
+          <img alt="Dela 手机连接页面，展示二维码、局域网地址与配对码" src="./assets/app-mobile.png" />
+        </div>
+      </section>
+
+      <section class="section" id="screens">
+        <div class="section-head">
+          <h2>软件界面</h2>
+          <p>真实界面，示例数据，已隐去个人信息。</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="界面预览">
           <button class="tab is-active" data-tab="home" role="tab" aria-selected="true">首页</button>
           <button class="tab" data-tab="todo" role="tab" aria-selected="false">待办</button>
           <button class="tab" data-tab="campus" role="tab" aria-selected="false">中大校园</button>
+          <button class="tab" data-tab="mobile" role="tab" aria-selected="false">手机连接</button>
         </div>
         <div class="shot" data-panel="home">
-          <img src="./assets/app-home.png" alt="Dela 工作台首页" loading="lazy" />
+          <img src="./assets/app-home.png" alt="Dela 首页" loading="lazy" />
         </div>
         <div class="shot" data-panel="todo" hidden>
           <img src="./assets/app-todo.png" alt="Dela 待办" loading="lazy" />
         </div>
         <div class="shot" data-panel="campus" hidden>
           <img src="./assets/app-campus.png" alt="Dela 中大校园" loading="lazy" />
-        </div><p class="footnote">示例数据与隔离环境，没有真实邮件或模型密钥。</p>
+        </div>
+        <div class="shot" data-panel="mobile" hidden>
+          <img src="./assets/app-mobile.png" alt="Dela 手机连接" loading="lazy" />
+        </div>
+        <p class="footnote">截图来自测试环境，不含真实邮箱、课程资料或密钥。</p>
       </section>
 
-      <section class="section" id="download">
-        <div class="download">
-          <div>
-            <p class="eyebrow">测试发行版</p>
-            <h2>下载 Dela 中大版</h2>
-            <p class="version">v1.0.0 · 2026.12.01</p>
-            <p class="hint">安装包未签名，请核对来源与 SHA256 后再安装。</p>
-          </div>
-          <div class="download-actions">
-            <a class="btn dark" href="https://github.com/qwq527/dela-sysu-desktop/releases/download/v1.0.0/Dela-SYSU-v3-1.0.0-win-x64.exe"><svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M3 5.6 10.4 4.1v6.9H3zM11.6 3.9 21 2.3v8.7h-9.4zM3 12h7.4v6.9L3 17.4zM11.6 12H21v8.7l-9.4-1.6z"/></svg>下载 Windows 版</a>
-            <p class="hint">装不上？可下载 <a href="https://github.com/qwq527/dela-sysu-desktop/releases/download/v1.0.0/Dela-SYSU-v3-1.0.0-portable-win-x64.zip">便携版 zip</a>，解压后直接运行。</p>
-
-            <a class="btn ghost" href="https://github.com/qwq527/dela-sysu-mobile/releases/download/v1.0.0/dela-sysu-mobile-1.0.0.apk"><svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M7 9h10v8a2 2 0 0 1-2 2h-1v3h-2v-3h-1v3H9v-3H8a2 2 0 0 1-2-2V9Zm-2 .5a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-3 0v-4A1.5 1.5 0 0 1 5 9.5Zm14 0a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-3 0v-4A1.5 1.5 0 0 1 19 9.5ZM8.2 4.1 7.4 2.8l1.1-.6.9 1.4a6.5 6.5 0 0 1 5.2 0l.9-1.4 1.1.6-.8 1.3A5.4 5.4 0 0 1 17 7H7a5.4 5.4 0 0 1 1.2-2.9ZM9.5 5.6a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2Zm5 0a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2Z"/></svg>下载 Android 版</a>
-            <p class="hint">下载会跳转到 GitHub Releases；国内网络可能较慢，可稍后重试或使用代理。</p>
-
-            <a class="btn ghost" href="https://github.com/qwq527" rel="noreferrer"><svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.2 3 .9.1-.7.4-1.2.7-1.5-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>查看源码</a>
-                        <p class="hint">Windows 便携包 SHA256</p>
-            <code id="sha-win">8fff126f9eb3b8ef33cc758260c88ca3b2b701d36ad5b05c41225f41481683db</code>
-            <button class="btn ghost small" data-copy="#sha-win" type="button">复制</button>
-            <p class="hint">Android APK SHA256</p>
-            <code id="sha-android">c21be68145821b81fd19a8085b70436b920aa07092023e5a3b5629a557d5731b</code>
-            <button class="btn ghost small" data-copy="#sha-android" type="button">复制</button>
-          </div>
+      <section class="section soft" id="guide">
+        <div class="section-head">
+          <h2>上手指南</h2>
+          <p>四步开始，不需要先配好全部功能。</p>
+        </div>
+        <div class="grid four">
+          <article class="card">
+            <span class="step">01</span>
+            <h3>导入课表</h3>
+            <p>在中大课表页粘贴教务课表文本，核对后保存。</p>
+          </article>
+          <article class="card">
+            <span class="step">02</span>
+            <h3>配置模型</h3>
+            <p>设置 → 模型服务，填入自己的 API Key。</p>
+          </article>
+          <article class="card">
+            <span class="step">03</span>
+            <h3>建课程项目</h3>
+            <p>我的课程 → 登记课程，课件和笔记放进项目。</p>
+          </article>
+          <article class="card">
+            <span class="step">04</span>
+            <h3>连手机</h3>
+            <p>手机连接页扫码，手机就能远程发任务。</p>
+          </article>
         </div>
       </section>
 
-      
+      <section class="section" id="download">
+        <div class="section-head">
+          <h2>下载</h2>
+          <p>Windows 与 Android 均可直接下载；安装包未签名，请核对校验值。</p>
+        </div>
+        <div class="grid two">
+          <article class="download-card">
+            <h3>Windows</h3>
+            <p class="muted">64 位 Intel / AMD</p>
+            <p class="size">安装包 · 167.8 MB</p>
+            <a class="btn dark" href="https://github.com/qwq527/dela-sysu-desktop/releases/download/v1.0.0/Dela-SYSU-v3-1.0.0-win-x64.exe">
+              <svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M3 5.6 10.4 4.1v6.9H3zM11.6 3.9 21 2.3v8.7h-9.4zM3 12h7.4v6.9L3 17.4zM11.6 12H21v8.7l-9.4-1.6z"/></svg>
+              下载 Windows 版
+            </a>
+            <p class="muted">
+              也可下载 <a href="https://github.com/qwq527/dela-sysu-desktop/releases/download/v1.0.0/Dela-SYSU-v3-1.0.0-portable-win-x64.zip">便携版 zip</a>，解压后运行。
+            </p>
+            <p class="muted">SHA256</p>
+            <code id="sha-win">e8c5a6194f5839ffb0391f1485265bd1a935d088f8753a1e691374e6ef6eee78</code>
+            <button class="btn ghost small" data-copy="#sha-win" type="button">复制</button>
+          </article>
+          <article class="download-card">
+            <h3>Android</h3>
+            <p class="muted">arm64，Android 8 及以上</p>
+            <p class="size">APK · 147.2 MB</p>
+            <a class="btn dark" href="https://github.com/qwq527/dela-sysu-mobile/releases/download/v1.0.0/dela-sysu-mobile-1.0.0.apk">
+              <svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M7 9h10v8a2 2 0 0 1-2 2h-1v3h-2v-3h-1v3H9v-3H8a2 2 0 0 1-2-2V9Zm-2 .5a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-3 0v-4A1.5 1.5 0 0 1 5 9.5Zm14 0a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-3 0v-4A1.5 1.5 0 0 1 19 9.5ZM8.2 4.1 7.4 2.8l1.1-.6.9 1.4a6.5 6.5 0 0 1 5.2 0l.9-1.4 1.1.6-.8 1.3A5.4 5.4 0 0 1 17 7H7a5.4 5.4 0 0 1 1.2-2.9ZM9.5 5.6a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2Zm5 0a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2Z"/></svg>
+              下载 Android 版
+            </a>
+            <p class="muted">需要允许安装未知来源应用。</p>
+            <p class="muted">SHA256</p>
+            <code id="sha-android">c21be68145821b81fd19a8085b70436b920aa07092023e5a3b5629a557d5731b</code>
+            <button class="btn ghost small" data-copy="#sha-android" type="button">复制</button>
+          </article>
+        </div>
+        <p class="footnote">
+          下载会跳转到 GitHub Releases；国内网络可能较慢。源码：
+          <a href="https://github.com/qwq527/dela-sysu-desktop">桌面端</a> ·
+          <a href="https://github.com/qwq527/dela-sysu-mobile">手机端</a>
+        </p>
+      </section>
+
       <section class="section soft" id="install">
         <div class="section-head">
           <h2>安装说明</h2>
@@ -144,21 +245,15 @@
         <div class="faq">
           <details open>
             <summary>Windows：SmartScreen 提示</summary>
-            <p>
-              双击安装包后如果出现「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」。
-              安装包没有代码签名，所以系统会警告；文件校验值可以在下载区核对。
-            </p>
+            <p>出现「Windows 已保护你的电脑」时，点「更多信息」→「仍要运行」。安装包没有代码签名，请同时核对上面的 SHA256。</p>
           </details>
           <details>
             <summary>Windows：便携版</summary>
-            <p>不想安装就下载便携版 zip，解压后直接运行 <code>Dela-SYSU-v3.exe</code>。</p>
+            <p>不想安装就下便携版 zip，解压后直接运行 <code>Dela-SYSU-v3.exe</code>。</p>
           </details>
           <details>
             <summary>Android：允许未知来源</summary>
-            <p>
-              下载 APK 后点开，系统提示「禁止安装未知应用」时，进入设置允许当前浏览器或文件管理器安装，
-              再返回继续。安装包体积约 130 MB，建议在 Wi-Fi 下下载。
-            </p>
+            <p>点开 APK 后按提示允许当前浏览器或文件管理器安装；APK 较大，建议 Wi-Fi 下载。</p>
           </details>
         </div>
       </section>
@@ -171,24 +266,15 @@
         <div class="faq">
           <details open>
             <summary>当前支持：同一局域网</summary>
-            <p>
-              电脑打开 Dela 后，进入「手机连接」页，用手机 App 扫二维码即可。
-              手机和电脑需要在同一个 Wi-Fi（宿舍路由器通常可以）。
-            </p>
+            <p>电脑打开 Dela 后进入「手机连接」页，手机 App 扫码即可。宿舍路由器通常可用。</p>
           </details>
           <details>
             <summary>校园网可能连不上</summary>
-            <p>
-              教学楼等公共 Wi-Fi 常开启 AP 隔离，设备之间无法互访；这不是 Dela 的问题。
-              可以换到手机热点，或使用下面两种跨网方式。
-            </p>
+            <p>教学楼等公共 Wi-Fi 常开启 AP 隔离，设备之间无法互访；可以换手机热点，或用下面的跨网方案。</p>
           </details>
           <details>
             <summary>跨网方案</summary>
-            <p>
-              电脑和手机都装 Tailscale 并登录同一账号，然后在「手机连接」页把地址改成 Tailscale 分配的
-              虚拟 IP；或在电脑上运行 Cloudflare 隧道，把隧道地址填进手机 App。中继服务尚未提供。
-            </p>
+            <p>电脑和手机都装 Tailscale 并登录同一账号，把「手机连接」页的地址改成 Tailscale 虚拟 IP；或在电脑跑 Cloudflare 隧道。中继服务尚未提供。</p>
           </details>
         </div>
       </section>
@@ -201,68 +287,66 @@
         <div class="faq">
           <details open>
             <summary>需要什么 Key</summary>
-            <p>
-              支持 DeepSeek 等 OpenAI 兼容接口。到对应平台申请 API Key，在 Dela 的
-              「设置 → 模型服务」里填写，Key 只保存在本机。
-            </p>
+            <p>支持 DeepSeek 等 OpenAI 兼容接口。在「设置 → 模型服务」填写，Key 只保存在本机。</p>
           </details>
           <details>
             <summary>没有 Key 能用吗</summary>
-            <p>
-              不能对话，但课程资料、待办、课表、邮箱等本地功能仍然可用。
-            </p>
+            <p>不能对话，但课程资料、待办、课表、邮箱等本地功能仍然可用。</p>
           </details>
         </div>
       </section>
 
-      <section class="section soft" id="faq">
+      <section class="section" id="faq">
         <div class="section-head">
           <h2>常见问题</h2>
         </div>
         <div class="faq">
           <details open>
             <summary>Dela 中大版是什么？</summary>
-            <p>
-              面向中大学习场景的 AI 桌面工作台，把本地项目、课程资料、邮箱、日历、便签和 AI
-              助手放在一起，基于上游 Dela 独立适配。
-            </p>
+            <p>面向中大学习场景的 AI 桌面工作台，把项目、课程、邮箱、日历、便签和 AI 助手放在一起。</p>
           </details>
           <details>
-            <summary>软件免费吗？</summary>
-            <p>
-              桌面应用按 GPL 开源许可提供。AI 模型服务可能产生费用，需自行配置 API
-              Key；本地课程、便签、文件不要求模型 Key。
-            </p>
+            <summary>和上游 Dela 是什么关系？</summary>
+            <p>基于 Chang-Yo 的开源项目 Dela 独立适配，保留署名与 GPL-3.0 许可；中大相关功能由本项目维护。</p>
           </details>
           <details>
-            <summary>支持哪些系统？</summary>
-            <p>目前只提供 Windows x64 安装包，暂不提供 macOS、Linux 或 Windows ARM 版本。</p>
+            <summary>是学校官方软件吗？</summary>
+            <p>不是。独立开发与维护，与中山大学没有隶属、授权或背书关系。</p>
           </details>
           <details>
-            <summary>和中山大学官方有关系吗？</summary>
-            <p>没有。这是独立维护的社区适配项目，与学校不存在官方隶属、授权或背书关系。</p>
+            <summary>支持 macOS 吗？</summary>
+            <p>代码基于 Electron，理论上支持；目前只发布了 Windows 构建，macOS 需要在 Mac 或 CI 上打包。</p>
+          </details>
+          <details>
+            <summary>手机能控制手机吗？</summary>
+            <p>不能。手机端目前只负责连电脑、发任务；没有 Android 无障碍或界面自动化能力。</p>
+          </details>
+          <details>
+            <summary>怎么确认安装包没被改过？</summary>
+            <p>用上面的 SHA256 与本地文件比对；一致说明文件完整。校验值不能替代发布者签名。</p>
           </details>
         </div>
       </section>
-
-</main>
+    </main>
 
     <footer class="footer">
       <div class="footer-inner">
-        <div class="brand">
-          <img alt="" src="./assets/hero.png" />
-          <span>Dela <em>中大版</em></span>
+        <div>
+          <strong>Dela 中大版</strong>
+          <p>面向中大学习场景的 AI 桌面工作台。</p>
         </div>
-        <p>
-          基于 Chang-Yo 的 Dela 独立适配 · GPL-3.0-or-later ·
-          <a href="https://github.com/qwq527" rel="noreferrer">GitHub</a>
-        </p>
+        <div class="footer-links">
+          <a href="#download">下载</a>
+          <a href="#install">安装</a>
+          <a href="https://github.com/qwq527">GitHub</a>
+          <a href="https://github.com/Chang-Yo/Dela">上游 Dela</a>
+        </div>
       </div>
-      <p class="note">与中山大学不存在官方隶属、授权或背书关系。</p>
+      <p class="footer-note">
+        基于 <a href="https://github.com/Chang-Yo/Dela">Chang-Yo 的 Dela</a> 适配，GPL-3.0-or-later。与中山大学无官方关联。
+      </p>
     </footer>
 
-    <script src="./app.js" defer></script>
+    <script src="./app.js"></script>
   </body>
 </html>
-
-
