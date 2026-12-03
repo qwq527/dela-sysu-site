@@ -518,3 +518,14 @@ code {
     grid-template-columns: 1fr;
   }
 }
+
+.split { position: relative; display: inline-flex; }
+.split > .btn.dark { border-radius: 12px 0 0 12px; margin-bottom: 0; }
+.split .split-toggle { border-radius: 0 12px 12px 0; margin-bottom: 0; padding: 11px 10px; border-left: 1px solid rgb(255 255 255 / 25%); }
+.platform-menu { position: absolute; left: 0; top: calc(100% + 8px); z-index: 30; min-width: 260px; padding: 6px; border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: 0 16px 40px rgb(0 0 0 / 12%); }
+.platform-menu a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; color: var(--ink); font-size: 14px; }
+.platform-menu a:hover { background: var(--accent-soft); text-decoration: none; }
+.platform-menu em { margin-left: auto; color: var(--ink-3); font-style: normal; font-size: 12px; }
+.platform-menu b { margin-left: auto; color: var(--accent); }
+.platform-menu svg { flex: none; }
+.platform-menu[hidden] { display: none; }
