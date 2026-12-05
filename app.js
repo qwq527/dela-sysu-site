@@ -56,3 +56,12 @@ expand?.addEventListener('click', () => {
   const limited = gallery.classList.toggle('limited');
   expand.textContent = limited ? '展开全部截图' : '收起截图';
 });
+
+const featureButtons = Array.from(document.querySelectorAll('[data-feature]'));
+const featurePanels = Array.from(document.querySelectorAll('[data-feature-panel]'));
+for (const button of featureButtons) {
+  button.addEventListener('click', () => {
+    for (const item of featureButtons) item.classList.toggle('is-active', item === button);
+    for (const panel of featurePanels) panel.hidden = panel.dataset.featurePanel !== button.dataset.feature;
+  });
+}
