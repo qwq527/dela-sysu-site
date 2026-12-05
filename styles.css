@@ -589,3 +589,9 @@ code {
 .prose h1{font-size:28px;color:var(--ink);margin:0 0 8px;}
 .prose h2{font-size:17px;color:var(--ink);margin:28px 0 8px;}
 .prose a{color:var(--accent);}
+
+/* 平台按钮合并为单一绿色胶囊 */
+.split{display:inline-flex !important;align-items:stretch;gap:0 !important;}
+.split > .btn{margin-left:0 !important;border-radius:999px 0 0 999px !important;background:var(--accent) !important;color:#fff !important;border:0 !important;}
+.split .split-toggle{margin-left:-1px !important;border-radius:0 999px 999px 0 !important;background:var(--accent) !important;color:#fff !important;border:0 !important;border-left:1px solid rgb(255 255 255 / 25%) !important;}
+.split .split-toggle:hover,.split > .btn:hover{background:var(--accent-strong,#095c32) !important;}
