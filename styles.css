@@ -535,3 +535,5 @@ code {
 .gallery img { width: 100%; display: block; }
 .gallery figcaption { padding: 10px 12px; font-size: 12px; color: var(--ink-2); }
 .gallery b { display: block; margin-bottom: 2px; color: var(--ink); font-size: 13px; }
+
+.gallery.limited figure:nth-child(n+7){display:none}
