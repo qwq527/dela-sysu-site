@@ -537,3 +537,12 @@ code {
 .gallery b { display: block; margin-bottom: 2px; color: var(--ink); font-size: 13px; }
 
 .gallery.limited figure:nth-child(n+7){display:none}
+
+.feature-tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+.feature-tabs .tab { padding:8px 14px; }
+.feature-stage { border:1px solid var(--line); border-radius:16px; overflow:hidden; background:#fff; }
+.feature-panel { margin:0; }
+.feature-panel img { width:100%; display:block; }
+.feature-panel figcaption { padding:12px 14px; font-size:12px; color:var(--ink-2); }
+.feature-panel figcaption b { display:block; margin-bottom:2px; color:var(--ink); font-size:13px; }
+.feature-panel[hidden] { display:none; }
