@@ -49,3 +49,10 @@ if (menuButton) {
     }
   });
 }
+
+const gallery = document.querySelector('#feature-gallery');
+const expand = document.querySelector('[data-expand-gallery]');
+expand?.addEventListener('click', () => {
+  const limited = gallery.classList.toggle('limited');
+  expand.textContent = limited ? '展开全部截图' : '收起截图';
+});
