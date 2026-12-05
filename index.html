@@ -171,30 +171,47 @@
       </section>
 
 
-      <section class="section" id="shots">
+            <section class="section" id="shots">
         <div class="section-head">
           <h2>功能预览</h2>
-          <p>全部为真实界面，示例数据，已隐去个人信息。</p>
+          <p>点一个功能，只看它的界面。</p>
         </div>
-        <div class="gallery limited" id="feature-gallery">
-          <figure><img alt="首页" src="./assets/shot-home.png" loading="lazy" /><figcaption><b>首页</b>项目、会话与一句话入口。</figcaption></figure>
-          <figure><img alt="待办" src="./assets/shot-todo.png" loading="lazy" /><figcaption><b>待办</b>月历与截止时间，颜色区分来源。</figcaption></figure>
-          <figure><img alt="资料汇总" src="./assets/shot-files.png" loading="lazy" /><figcaption><b>资料汇总</b>项目文件树与 PDF 同屏，点开即读。</figcaption></figure>
-          <figure><img alt="邮箱" src="./assets/shot-mail.png" loading="lazy" /><figcaption><b>邮箱</b>收件箱、已删除与恢复，本地缓存。</figcaption></figure>
-          <figure><img alt="文献阅读" src="./assets/shot-reader.png" loading="lazy" /><figcaption><b>文献阅读</b>原文、翻译与批注并列，可保存笔记。</figcaption></figure>
-          <figure><img alt="便签" src="./assets/shot-notes.png" loading="lazy" /><figcaption><b>便签</b>随手记录，支持复制为 Markdown。</figcaption></figure>
-          <figure><img alt="中大校园" src="./assets/shot-campus.png" loading="lazy" /><figcaption><b>中大校园</b>办事入口汇总，可提取教务通知截止日期。</figcaption></figure>
-          <figure><img alt="中大课表" src="./assets/shot-timetable.png" loading="lazy" /><figcaption><b>中大课表</b>按周查看课程、教室与教师。</figcaption></figure>
-          <figure><img alt="逸友区" src="./assets/shot-community.png" loading="lazy" /><figcaption><b>逸友区</b>浏览、搜索课程资料与帖子。</figcaption></figure>
-          <figure><img alt="手机连接" src="./assets/shot-phone.png" loading="lazy" /><figcaption><b>手机连接</b>配对信息默认隐藏，可随时重启网关。</figcaption></figure>
-          <figure><img alt="设置" src="./assets/shot-settings.png" loading="lazy" /><figcaption><b>设置</b>主题、强调色、字号与图标。</figcaption></figure>
-          <figure><img alt="工作示例" src="./assets/shot-work.png" loading="lazy" /><figcaption><b>工作示例</b>一次真实任务：搜索、读网页、整理表格。</figcaption></figure>
-          <figure><img alt="选中即评论" src="./assets/shot-comment.png" loading="lazy" /><figcaption><b>选中即评论</b>选中文字直接提问，不打断主线。</figcaption></figure>
-          <figure><img alt="旁问" src="./assets/shot-sidechat.png" loading="lazy" /><figcaption><b>旁问</b>侧边开小窗追问，关闭后不保留。</figcaption></figure>
-          <figure><img alt="会话内浏览文件" src="./assets/shot-inline-files.png" loading="lazy" /><figcaption><b>会话内浏览文件</b>对话旁直接打开 PDF，不切窗口。</figcaption></figure>
-          <figure><img alt="图文混排输入框" src="./assets/shot-composer.png" loading="lazy" /><figcaption><b>图文混排输入框</b>引用、附件与图片混排，发送前可预览。</figcaption></figure>
+        <div class="feature-tabs" role="tablist" aria-label="功能截图">
+          <button class="tab is-active" data-feature="shot-home.png" role="tab" aria-selected="true">首页</button>
+          <button class="tab" data-feature="shot-todo.png" role="tab" aria-selected="false">待办</button>
+          <button class="tab" data-feature="shot-files.png" role="tab" aria-selected="false">资料汇总</button>
+          <button class="tab" data-feature="shot-mail.png" role="tab" aria-selected="false">邮箱</button>
+          <button class="tab" data-feature="shot-reader.png" role="tab" aria-selected="false">文献阅读</button>
+          <button class="tab" data-feature="shot-notes.png" role="tab" aria-selected="false">便签</button>
+          <button class="tab" data-feature="shot-campus.png" role="tab" aria-selected="false">中大校园</button>
+          <button class="tab" data-feature="shot-timetable.png" role="tab" aria-selected="false">中大课表</button>
+          <button class="tab" data-feature="shot-community.png" role="tab" aria-selected="false">逸友区</button>
+          <button class="tab" data-feature="shot-phone.png" role="tab" aria-selected="false">手机连接</button>
+          <button class="tab" data-feature="shot-settings.png" role="tab" aria-selected="false">设置</button>
+          <button class="tab" data-feature="shot-work.png" role="tab" aria-selected="false">工作示例</button>
+          <button class="tab" data-feature="shot-comment.png" role="tab" aria-selected="false">选中即评论</button>
+          <button class="tab" data-feature="shot-sidechat.png" role="tab" aria-selected="false">旁问</button>
+          <button class="tab" data-feature="shot-inline-files.png" role="tab" aria-selected="false">会话内浏览文件</button>
+          <button class="tab" data-feature="shot-composer.png" role="tab" aria-selected="false">图文混排输入框</button>
         </div>
-        <button class="btn ghost" data-expand-gallery type="button">展开全部截图</button>
+        <div class="feature-stage">
+          <figure class="feature-panel" data-feature-panel="shot-home.png"><img alt="首页" src="./assets/shot-home.png" loading="lazy" /><figcaption><b>首页</b>项目、会话与一句话入口。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-todo.png" hidden><img alt="待办" src="./assets/shot-todo.png" loading="lazy" /><figcaption><b>待办</b>月历与截止时间，颜色区分来源。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-files.png" hidden><img alt="资料汇总" src="./assets/shot-files.png" loading="lazy" /><figcaption><b>资料汇总</b>项目文件树与 PDF 同屏。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-mail.png" hidden><img alt="邮箱" src="./assets/shot-mail.png" loading="lazy" /><figcaption><b>邮箱</b>收件箱、已删除与恢复。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-reader.png" hidden><img alt="文献阅读" src="./assets/shot-reader.png" loading="lazy" /><figcaption><b>文献阅读</b>原文、翻译与批注并列。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-notes.png" hidden><img alt="便签" src="./assets/shot-notes.png" loading="lazy" /><figcaption><b>便签</b>随手记录，复制为 Markdown。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-campus.png" hidden><img alt="中大校园" src="./assets/shot-campus.png" loading="lazy" /><figcaption><b>中大校园</b>办事入口汇总。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-timetable.png" hidden><img alt="中大课表" src="./assets/shot-timetable.png" loading="lazy" /><figcaption><b>中大课表</b>按周查看课程与教室。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-community.png" hidden><img alt="逸友区" src="./assets/shot-community.png" loading="lazy" /><figcaption><b>逸友区</b>浏览、搜索课程资料。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-phone.png" hidden><img alt="手机连接" src="./assets/shot-phone.png" loading="lazy" /><figcaption><b>手机连接</b>配对信息默认隐藏。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-settings.png" hidden><img alt="设置" src="./assets/shot-settings.png" loading="lazy" /><figcaption><b>设置</b>主题、强调色、字号。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-work.png" hidden><img alt="工作示例" src="./assets/shot-work.png" loading="lazy" /><figcaption><b>工作示例</b>搜索、读网页、整理表格。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-comment.png" hidden><img alt="选中即评论" src="./assets/shot-comment.png" loading="lazy" /><figcaption><b>选中即评论</b>选中文字直接提问。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-sidechat.png" hidden><img alt="旁问" src="./assets/shot-sidechat.png" loading="lazy" /><figcaption><b>旁问</b>侧边小窗追问。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-inline-files.png" hidden><img alt="会话内浏览文件" src="./assets/shot-inline-files.png" loading="lazy" /><figcaption><b>会话内浏览文件</b>对话旁直接打开 PDF。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-composer.png" hidden><img alt="图文混排输入框" src="./assets/shot-composer.png" loading="lazy" /><figcaption><b>图文混排输入框</b>引用、附件与图片混排。</figcaption></figure>
+        </div>
       </section>
 
       <section class="section soft" id="guide">
