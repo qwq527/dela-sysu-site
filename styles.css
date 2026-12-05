@@ -546,3 +546,7 @@ code {
 .feature-panel figcaption { padding:12px 14px; font-size:12px; color:var(--ink-2); }
 .feature-panel figcaption b { display:block; margin-bottom:2px; color:var(--ink); font-size:13px; }
 .feature-panel[hidden] { display:none; }
+
+.split .split-toggle{background:var(--accent);color:#fff;border-left:1px solid rgba(255,255,255,.18);border-radius:0 999px 999px 0;padding:0 14px;}
+.split .split-toggle:hover{background:var(--accent-strong,#095c32);}
+.derivative{margin:0 0 18px;color:var(--ink-2);font-size:13px;line-height:1.7;}
