@@ -614,7 +614,7 @@ code {
 .d-project{display:flex;align-items:center;gap:14px;}
 .d-project>img{width:72px;height:72px;object-fit:contain;flex:none;}
 .d-project>div{display:flex;flex-direction:column;line-height:1.6;}
-.d-project strong{font-size:18px;font-weight:600;}
+.d-project strong{font-size:18px;font-weight:600;color:var(--ink);}
 .d-project span{font-size:11px;color:var(--ink-3);}
 .d-label{letter-spacing:.04em;}
 .d-connection{font-size:11px;color:var(--ink-3);}
