@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="./assets/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/icon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/icon-180.png" />
+    <link rel="canonical" href="https://delasysu.netlify.app/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dela 中大版 · AI 桌面学习工作台</title>
+    <meta
+      name="description"
+      content="面向中山大学学习场景的 AI 桌面工作台：课程资料、待办、课表、邮箱、文献阅读与 AI 助手放在一起，手机可以扫码连回电脑。"
+    />
+    <link rel="stylesheet" href="./styles.css?v=20261209" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要内容</a>
+
+    <header class="nav">
+      <a class="brand" href="#top">
+        <img alt="" src="./assets/hero.png" />
+        <span>Dela <em>中大版</em></span>
+      </a>
+      <nav>
+        <a href="#product">产品</a>
+        <a href="#features">功能</a>
+        <a href="#screens">界面</a>
+        <a href="#download">下载</a>
+        <a href="#guide">上手</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="link" href="https://github.com/qwq527" rel="noreferrer">GitHub</a>
+        <a class="pill" href="#download">下载</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">v1.0.0 · 测试发行版</p>
+          <h1>Dela<br /><span>中大版</span></h1>
+          <p class="tagline">An agent harness designed for SYSUer</p>
+          <p class="desc">
+            导入教务课表，整理课程资料，在桌面上阅读、批注、提问；出门在外时，用手机扫码连回电脑继续用。
+          </p>
+          <div class="actions">
+            <a class="btn dark" href="https://github.com/qwq527/dela-sysu-desktop/releases/download/v1.0.0/Dela-SYSU-1.0.0-win-x64.exe"><svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M3 5.6 10.4 4.1v6.9H3zM11.6 3.9 21 2.3v8.7h-9.4zM3 12h7.4v6.9L3 17.4zM11.6 12H21v8.7l-9.4-1.6z"/></svg>Windows 版</a>
+            <a class="btn ghost" href="https://github.com/qwq527/dela-sysu-mobile/releases/download/v1.0.0/dela-sysu-mobile-1.0.0.apk">
+              <svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M6 9h12v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9Zm-2 .8a1.6 1.6 0 0 1 3.2 0v4.4a1.6 1.6 0 0 1-3.2 0V9.8Zm12.8 0a1.6 1.6 0 0 1 3.2 0v4.4a1.6 1.6 0 0 1-3.2 0V9.8ZM8.3 4.2 7.5 2.9l1-.6.9 1.4a6.6 6.6 0 0 1 5.2 0l.9-1.4 1 .6-.8 1.3A5.5 5.5 0 0 1 17.2 7H6.8a5.5 5.5 0 0 1 1.5-2.8ZM9.6 5.7a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4Zm4.8 0a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4Z"/></svg>
+              Android 版
+            </a>
+            <a class="btn ghost" href="https://github.com/qwq527" rel="noreferrer">
+              <svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.2 3 .9.1-.7.4-1.2.7-1.5-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+              GitHub
+            </a>
+          </div>
+          <p class="meta">Windows x64 · 免费开源 · AI 服务自行配置</p>
+        </div>
+        <div class="hero-art">
+          <img alt="Dela 中大版角色立绘" src="./assets/hero.png" />
+        </div>
+      </section>
+
+      <section class="origin">
+        <div class="origin-inner">
+          <div class="d-credits">
+            <div class="d-project">
+              <img alt="Dela SYSU 人物 Logo，带绿色校园发饰" width="72" height="72" src="./assets/dela-sysu-artwork.webp" />
+              <div><span class="d-label">独立衍生项目</span><strong>Dela SYSU</strong><span>为中大学习场景适配</span></div>
+            </div>
+            <span class="d-connection">衍生自</span>
+            <a class="d-project" href="https://dela.changyo.me" target="_blank" rel="noreferrer">
+              <img alt="原作 Dela 人物 Logo" width="72" height="72" src="./assets/dela-logo.png" />
+              <div><span class="d-label">原作 · Chang-Yo</span><strong>Dela</strong><span class="d-visit">访问原作者官网</span></div>
+            </a>
+          </div>
+          <p class="d-desc">延续 Dela 的开源基础，为中大校园场景独立适配。<a href="./about.html">了解项目来源</a><span>非学校官方产品</span></p>
+        </div>
+      </section>
+
+      <section class="section" id="product">
+        <div class="section-head">
+          <h2>为一个更顺手的学习桌面而生</h2>
+          <p>本地优先：资料留在自己电脑；AI 只在你配置模型后参与。</p>
+        </div>
+        <div class="grid three">
+          <article class="card">
+            <h3>课程即项目</h3>
+            <p>一门课一个本地项目，课件、笔记、批注和对话放在同一处。</p>
+          </article>
+          <article class="card">
+            <h3>AI 在项目里干活</h3>
+            <p>读写文件、跑命令、整理资料，结果回到对话里，随时可查。</p>
+          </article>
+          <article class="card">
+            <h3>手机连回电脑</h3>
+            <p>扫码配对后，手机发任务、电脑执行；离开宿舍也能继续。</p>
+          </article>
+        </div>
+        <div class="overview-grid">
+          <figure><img alt="电脑端总览" src="./assets/shot-home.png" loading="lazy" /><figcaption>电脑端总览</figcaption></figure>
+          <figure class="overview-mobile"><img alt="手机端总览" src="./assets/shot-app-chats.png" loading="lazy" /><figcaption>手机端总览</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="section soft" id="features">
+        <div class="section-head">
+          <h2>功能一览</h2>
+          <p>桌面端覆盖学习主流程，手机端补齐随时可用。</p>
+        </div>
+        <div class="grid three">
+          <article class="card feature">
+            <h3>待办与课表</h3>
+            <p>从教务通知提取截止日期，和课程、项目放在一起。</p>
+          </article>
+          <article class="card feature">
+            <h3>校园邮箱</h3>
+            <p>配置中大邮箱后收发邮件，撰写时可直接拖文件当附件。</p>
+          </article>
+          <article class="card feature">
+            <h3>文献阅读</h3>
+            <p>PDF 原文、批注与 AI 提问同屏，批注可导出 Markdown。</p>
+          </article>
+          <article class="card feature">
+            <h3>便签与资料</h3>
+            <p>随手记录、按课程归档，资料树和对话共用一套项目。</p>
+          </article>
+          <article class="card feature">
+            <h3>状态与通知</h3>
+            <p>会话运行中转圈，完成变绿，等待输入变黄，异常变红。</p>
+          </article>
+          <article class="card feature">
+            <h3>技能与 MCP</h3>
+            <p>用技能扩展工作流，接入 MCP 服务，工具能力可插拔。</p>
+          </article>
+        </div>
+
+        <div class="highlight">
+          <div>
+            <h3>手机端：把电脑带到手边</h3>
+            <p>桌面打开 Dela，进入「手机连接」，手机扫码即可。手机负责发指令，电脑负责读写文件和执行命令。</p>
+            <ul>
+              <li>扫码配对，不用手抄 IP</li>
+              <li>手机可新建会话、选择工作文件夹</li>
+              <li>电脑关机或网关退出即断开，不会偷偷常驻</li>
+            </ul>
+          </div>
+          <img alt="Dela 手机连接页面，展示二维码、局域网地址与配对码" src="./assets/app-mobile.png" />
+        </div>
+      </section>
+
+
+
+            <section class="section" id="shots">
+        <div class="section-head">
+          <h2>软件界面与功能预览</h2>
+          <p>点一个功能，只看它的界面。</p>
+        </div>
+                <p class="feature-group">电脑端</p>
+        <div class="feature-tabs" role="tablist" aria-label="电脑端界面">
+          <button class="tab is-active" data-feature="shot-home.png" role="tab" aria-selected="true">首页</button>
+          <button class="tab" data-feature="shot-todo.png" role="tab" aria-selected="false">待办</button>
+          <button class="tab" data-feature="shot-files.png" role="tab" aria-selected="false">资料汇总</button>
+          <button class="tab" data-feature="shot-mail.png" role="tab" aria-selected="false">邮箱</button>
+          <button class="tab" data-feature="shot-reader.png" role="tab" aria-selected="false">文献阅读</button>
+          <button class="tab" data-feature="shot-notes.png" role="tab" aria-selected="false">便签</button>
+          <button class="tab" data-feature="shot-campus.png" role="tab" aria-selected="false">中大校园</button>
+          <button class="tab" data-feature="shot-timetable.png" role="tab" aria-selected="false">中大课表</button>
+          <button class="tab" data-feature="shot-community.png" role="tab" aria-selected="false">逸友区</button>
+          <button class="tab" data-feature="shot-phone.png" role="tab" aria-selected="false">手机连接</button>
+          <button class="tab" data-feature="shot-settings.png" role="tab" aria-selected="false">设置</button>
+          <button class="tab" data-feature="shot-work.png" role="tab" aria-selected="false">工作示例</button>
+          <button class="tab" data-feature="shot-comment.png" role="tab" aria-selected="false">选中即评论</button>
+          <button class="tab" data-feature="shot-sidechat.png" role="tab" aria-selected="false">旁问</button>
+          <button class="tab" data-feature="shot-inline-files.png" role="tab" aria-selected="false">会话内浏览文件</button>
+          <button class="tab" data-feature="shot-composer.png" role="tab" aria-selected="false">图文混排输入框</button>
+          <button class="tab" data-feature="shot-auto-tasks.png" role="tab" aria-selected="false">自动化任务</button>
+          <button class="tab" data-feature="shot-auto-run.png" role="tab" aria-selected="false">自动化任务运行示例</button>
+        </div>
+        <p class="feature-group">手机端</p>
+        <div class="feature-tabs" role="tablist" aria-label="手机端界面">
+          <button class="tab" data-feature="shot-app-chats.png" role="tab" aria-selected="false">手机对话</button>
+          <button class="tab" data-feature="shot-app-today.png" role="tab" aria-selected="false">手机待办</button>
+          <button class="tab" data-feature="shot-app-settings.png" role="tab" aria-selected="false">手机设置</button>
+          <button class="tab" data-feature="shot-app-newchat.png" role="tab" aria-selected="false">手机新建会话</button>
+          <button class="tab" data-feature="shot-app-chat.png" role="tab" aria-selected="false">手机会话内容</button>
+        </div>
+<div class="feature-stage">
+          <figure class="feature-panel" data-feature-panel="shot-home.png"><img alt="首页" src="./assets/shot-home.png" loading="lazy" /><figcaption><b>首页</b>项目、会话与一句话入口。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-todo.png" hidden><img alt="待办" src="./assets/shot-todo.png" loading="lazy" /><figcaption><b>待办</b>月历与截止时间，颜色区分来源。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-files.png" hidden><img alt="资料汇总" src="./assets/shot-files.png" loading="lazy" /><figcaption><b>资料汇总</b>项目文件树与 PDF 同屏。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-mail.png" hidden><img alt="邮箱" src="./assets/shot-mail.png" loading="lazy" /><figcaption><b>邮箱</b>收件箱、已删除与恢复。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-reader.png" hidden><img alt="文献阅读" src="./assets/shot-reader.png" loading="lazy" /><figcaption><b>文献阅读</b>原文、翻译与批注并列。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-notes.png" hidden><img alt="便签" src="./assets/shot-notes.png" loading="lazy" /><figcaption><b>便签</b>随手记录，复制为 Markdown。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-campus.png" hidden><img alt="中大校园" src="./assets/shot-campus.png" loading="lazy" /><figcaption><b>中大校园</b>办事入口汇总。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-timetable.png" hidden><img alt="中大课表" src="./assets/shot-timetable.png" loading="lazy" /><figcaption><b>中大课表</b>按周查看课程与教室。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-community.png" hidden><img alt="逸友区" src="./assets/shot-community.png" loading="lazy" /><figcaption><b>逸友区</b>浏览、搜索课程资料。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-phone.png" hidden><img alt="手机连接" src="./assets/shot-phone.png" loading="lazy" /><figcaption><b>手机连接</b>配对信息默认隐藏。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-settings.png" hidden><img alt="设置" src="./assets/shot-settings.png" loading="lazy" /><figcaption><b>设置</b>主题、强调色、字号。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-work.png" hidden><img alt="工作示例" src="./assets/shot-work.png" loading="lazy" /><figcaption><b>工作示例</b>搜索、读网页、整理表格。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-comment.png" hidden><img alt="选中即评论" src="./assets/shot-comment.png" loading="lazy" /><figcaption><b>选中即评论</b>选中文字直接提问。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-sidechat.png" hidden><img alt="旁问" src="./assets/shot-sidechat.png" loading="lazy" /><figcaption><b>旁问</b>侧边小窗追问。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-inline-files.png" hidden><img alt="会话内浏览文件" src="./assets/shot-inline-files.png" loading="lazy" /><figcaption><b>会话内浏览文件</b>对话旁直接打开 PDF。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-composer.png" hidden><img alt="图文混排输入框" src="./assets/shot-composer.png" loading="lazy" /><figcaption><b>图文混排输入框</b>引用、附件与图片混排。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-auto-tasks.png" hidden><img alt="自动化任务" src="./assets/shot-auto-tasks.png" loading="lazy" /><figcaption><b>自动化任务</b>按间隔把同一段指令交给指定会话。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-auto-run.png" hidden><img alt="自动化任务运行示例" src="./assets/shot-auto-run.png" loading="lazy" /><figcaption><b>自动化任务运行示例</b>到点后在会话里自动执行一轮。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-app-chats.png" hidden><img alt="手机对话" src="./assets/shot-app-chats.png" loading="lazy" /><figcaption><b>手机对话</b>会话列表、项目筛选与批量归档。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-app-today.png" hidden><img alt="手机待办" src="./assets/shot-app-today.png" loading="lazy" /><figcaption><b>手机待办</b>今天的课程与待办截止时间。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-app-settings.png" hidden><img alt="手机设置" src="./assets/shot-app-settings.png" loading="lazy" /><figcaption><b>手机设置</b>网关地址、诊断信息与外观。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-app-newchat.png" hidden><img alt="手机新建会话" src="./assets/shot-app-newchat.png" loading="lazy" /><figcaption><b>手机新建会话</b>选择工作文件夹后开始对话。</figcaption></figure>
+          <figure class="feature-panel" data-feature-panel="shot-app-chat.png" hidden><img alt="手机会话内容" src="./assets/shot-app-chat.png" loading="lazy" /><figcaption><b>手机会话内容</b>电脑执行，手机查看结果。</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="section soft" id="guide">
+        <div class="section-head">
+          <h2>上手指南</h2>
+          <p>四步开始，不需要先配好全部功能。</p>
+        </div>
+        <div class="grid four">
+          <article class="card">
+            <span class="step">01</span>
+            <h3>导入课表</h3>
+            <p>在中大课表页粘贴教务课表文本，核对后保存。</p>
+          </article>
+          <article class="card">
+            <span class="step">02</span>
+            <h3>配置模型</h3>
+            <p>设置 → 模型服务，填入自己的 API Key。</p>
+          </article>
+          <article class="card">
+            <span class="step">03</span>
+            <h3>建课程项目</h3>
+            <p>我的课程 → 登记课程，课件和笔记放进项目。</p>
+          </article>
+          <article class="card">
+            <span class="step">04</span>
+            <h3>连手机</h3>
+            <p>手机连接页扫码，手机就能远程发任务。</p>
+          </article>
+        </div>
+      </section>
+
+
+      <section class="section" id="updates">
+        <div class="section-head updates-head">
+          <h2>最近更新</h2>
+          <a class="link" href="https://github.com/qwq527/dela-sysu-desktop/releases" target="_blank" rel="noreferrer">全部更新日志</a>
+        </div>
+        <div class="updates-grid">
+          <article class="update-card">
+            <div class="update-title"><h3>v1.0.0</h3><span class="badge">正式版</span></div>
+            <p class="update-date">2026.12.05</p>
+            <p class="update-note">Windows 桌面端与 Android 客户端同版发布；手机扫码即可连接电脑。</p>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="download">
+        <div class="section-head">
+          <h2>下载</h2>
+          <p>Windows 与 Android 均可直接下载；安装包未签名，请核对校验值。</p>
+        </div>
+        <div class="grid two">
+          <article class="download-card">
+            <h3>Windows</h3>
+            <p class="muted">64 位 Intel / AMD</p>
+            <p class="size">安装包 · 147.9 MB</p>
+            <a class="btn dark" href="https://github.com/qwq527/dela-sysu-desktop/releases/download/v1.0.0/Dela-SYSU-1.0.0-win-x64.exe">
+              <svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M3 5.6 10.4 4.1v6.9H3zM11.6 3.9 21 2.3v8.7h-9.4zM3 12h7.4v6.9L3 17.4zM11.6 12H21v8.7l-9.4-1.6z"/></svg>
+              下载 Windows 版
+            </a>
+            <p class="muted">也可下载 <a href="https://github.com/qwq527/dela-sysu-desktop/releases/download/v1.0.0/Dela-SYSU-1.0.0-win-x64.zip">便携版 zip</a>，解压后运行。</p>
+            <p class="muted">SHA256</p>
+            <code id="sha-win">1d4372da4f3b507c735e3f439c815eb33d0b0d803d9d5b264f3cb505f32980a9</code>
+            <button class="btn ghost small" data-copy="#sha-win" type="button">复制</button>
+          </article>
+          <article class="download-card">
+            <h3>Android</h3>
+            <p class="muted">arm64，Android 8 及以上</p>
+            <p class="size">APK · 147.3 MB</p>
+            <a class="btn dark" href="https://github.com/qwq527/dela-sysu-mobile/releases/download/v1.0.0/dela-sysu-mobile-1.0.0.apk">
+              <svg aria-hidden="true" fill="currentColor" height="18" viewBox="0 0 24 24" width="18"><path d="M6 9h12v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9Zm-2 .8a1.6 1.6 0 0 1 3.2 0v4.4a1.6 1.6 0 0 1-3.2 0V9.8Zm12.8 0a1.6 1.6 0 0 1 3.2 0v4.4a1.6 1.6 0 0 1-3.2 0V9.8ZM8.3 4.2 7.5 2.9l1-.6.9 1.4a6.6 6.6 0 0 1 5.2 0l.9-1.4 1 .6-.8 1.3A5.5 5.5 0 0 1 17.2 7H6.8a5.5 5.5 0 0 1 1.5-2.8ZM9.6 5.7a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4Zm4.8 0a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4Z"/></svg>
+              下载 Android 版
+            </a>
+            <p class="muted">需要允许安装未知来源应用。</p>
+            <p class="muted">SHA256</p>
+            <code id="sha-android">a6e22673aa2b7c9458771e77de74371208f76be2229ab20a507848c28de7df0e</code>
+            <button class="btn ghost small" data-copy="#sha-android" type="button">复制</button>
+          </article>
+        </div>
+        <p class="footnote">
+          下载会跳转到 GitHub Releases；国内网络可能较慢。源码：
+          <a href="https://github.com/qwq527/dela-sysu-desktop">桌面端</a> ·
+          <a href="https://github.com/qwq527/dela-sysu-mobile">手机端</a>
+        </p>
+      </section>
+
+      <section class="section soft" id="install">
+        <div class="section-head">
+          <h2>安装说明</h2>
+          <p>两个平台都会拦截未签名应用，这是正常的。</p>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>Windows：SmartScreen 提示</summary>
+            <p>出现「Windows 已保护你的电脑」时，点「更多信息」→「仍要运行」。安装包没有代码签名，请同时核对上面的 SHA256。</p>
+          </details>
+          <details>
+            <summary>Windows：便携版</summary>
+            <p>不想安装就下便携版 zip，解压后直接运行 <code>Dela-SYSU.exe</code>。</p>
+          </details>
+          <details>
+            <summary>Android：允许未知来源</summary>
+            <p>点开 APK 后按提示允许当前浏览器或文件管理器安装；APK 较大，建议 Wi-Fi 下载。</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section" id="network">
+        <div class="section-head">
+          <h2>网络要求</h2>
+          <p>手机控制电脑，依赖两台设备能互相访问。</p>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>当前支持：同一局域网</summary>
+            <p>电脑打开 Dela 后进入「手机连接」页，手机 App 扫码即可。宿舍路由器通常可用。</p>
+          </details>
+          <details>
+            <summary>校园网可能连不上</summary>
+            <p>教学楼等公共 Wi-Fi 常开启 AP 隔离，设备之间无法互访；可以换手机热点，或用下面的跨网方案。</p>
+          </details>
+          <details>
+            <summary>跨网方案</summary>
+            <p>电脑和手机都装 Tailscale 并登录同一账号，把「手机连接」页的地址改成 Tailscale 虚拟 IP；或在电脑跑 Cloudflare 隧道。中继服务尚未提供。</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section soft" id="key">
+        <div class="section-head">
+          <h2>模型 API Key</h2>
+          <p>Dela 不内置模型额度，需要你自己的 Key。</p>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>需要什么 Key</summary>
+            <p>支持 DeepSeek 等 OpenAI 兼容接口。在「设置 → 模型服务」填写，Key 只保存在本机。</p>
+          </details>
+          <details>
+            <summary>没有 Key 能用吗</summary>
+            <p>不能对话，但课程资料、待办、课表、邮箱等本地功能仍然可用。</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="section-head">
+          <h2>常见问题</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>Dela 中大版是什么？</summary>
+            <p>面向中大学习场景的 AI 桌面工作台，把项目、课程、邮箱、日历、便签和 AI 助手放在一起。</p>
+          </details>
+          <details>
+            <summary>和上游 Dela 是什么关系？</summary>
+            <p>基于 Chang-Yo 的开源项目 Dela 独立适配，保留署名与 GPL-3.0 许可；中大相关功能由本项目维护。</p>
+          </details>
+          <details>
+            <summary>是学校官方软件吗？</summary>
+            <p>不是。独立开发与维护，与中山大学没有隶属、授权或背书关系。</p>
+          </details>
+          <details>
+            <summary>支持 macOS 吗？</summary>
+            <p>代码基于 Electron，理论上支持；目前只发布了 Windows 构建，macOS 需要在 Mac 或 CI 上打包。</p>
+          </details>
+          <details>
+            <summary>手机能控制手机吗？</summary>
+            <p>不能。手机端目前只负责连电脑、发任务；没有 Android 无障碍或界面自动化能力。</p>
+          </details>
+          <details>
+            <summary>怎么确认安装包没被改过？</summary>
+            <p>用上面的 SHA256 与本地文件比对；一致说明文件完整。校验值不能替代发布者签名。</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    
+      <footer class="footer">
+        <div class="derivative-row">
+          <div class="d-credits">
+            <div class="d-project">
+              <img alt="Dela SYSU 人物 Logo，带绿色校园发饰" width="72" height="72" src="./assets/dela-sysu-artwork.webp" />
+              <div><span class="d-label">独立衍生项目</span><strong>Dela SYSU</strong><span>为中大学习场景适配</span></div>
+            </div>
+            <span class="d-connection">衍生自</span>
+            <a class="d-project" href="https://dela.changyo.me" target="_blank" rel="noreferrer">
+              <img alt="原作 Dela 人物 Logo" width="72" height="72" src="./assets/dela-logo.png" />
+              <div><span class="d-label">原作 · Chang-Yo</span><strong>Dela</strong><span class="d-visit">访问原作者官网</span></div>
+            </a>
+          </div>
+          <p class="d-desc">延续 Dela 的开源基础，为中大校园场景独立适配。<a href="./about.html">了解项目来源</a><span>非学校官方产品</span></p>
+        </div>
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo"><img alt="Dela SYSU" src="./assets/icon-180.png" /><strong>Dela <span>SYSU</span></strong></div>
+            <p>面向中大学习场景的<br />AI 桌面工作台。</p>
+          </div>
+          <div class="footer-col"><h4>开始使用</h4><a href="#download">下载与安装</a><a href="#guide">上手指南</a><a href="#updates">更新日志</a><a href="https://github.com/qwq527/dela-sysu-desktop/issues" target="_blank" rel="noreferrer">问题反馈</a></div>
+          <div class="footer-col"><h4>项目</h4><a href="https://github.com/qwq527/dela-sysu-desktop" target="_blank" rel="noreferrer">中大版源码</a><a href="https://github.com/qwq527/dela-sysu-mobile" target="_blank" rel="noreferrer">手机端源码</a><a href="https://github.com/ChangeYourself/dela" target="_blank" rel="noreferrer">原作 Dela · GitHub</a><a href="https://dela.changyo.me" target="_blank" rel="noreferrer">原作者官网</a></div>
+          <div class="footer-col"><h4>说明</h4><a href="./privacy.html">隐私说明</a><a href="./terms.html">使用条款</a><a href="./license.html">GPL 开源许可</a></div>
+        </div>
+                <div class="footer-bottom"><span>Dela 中大版是独立开发与维护的项目，与中山大学不存在官方隶属、授权或背书关系。</span><span>站点更新 2026-12-05 · GPL-3.0-or-later</span></div>
+      </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
