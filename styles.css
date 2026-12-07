@@ -624,3 +624,8 @@ code {
 .d-desc span{display:block;font-size:11px;}
 @media (max-width:900px){.derivative-row,.origin-inner{flex-direction:column;align-items:flex-start;gap:22px;}.d-desc{border:0;border-top:1px solid var(--line);width:100%;padding:18px 0 0;}.d-desc span{display:inline;margin-left:12px;}}
 @media (max-width:560px){.d-credits{gap:12px;flex-wrap:wrap;}.d-project{gap:10px;}.d-project>img{width:52px;height:52px;}.d-project strong{font-size:15px;}.d-project span{font-size:10px;}.d-connection{display:none;}.d-desc{font-size:12px;}.d-desc a{display:block;margin-left:0;}.d-desc span{margin:6px 0 0;font-size:10px;}}
+
+/* 衍生关系：三项并排，窄屏自动换行 */
+.d-credits{flex-wrap:wrap;}
+@media (max-width:1080px){.origin-inner{flex-direction:column;align-items:flex-start;gap:20px;}}
+
